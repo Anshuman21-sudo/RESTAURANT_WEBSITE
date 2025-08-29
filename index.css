@@ -1,0 +1,137 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+*{
+    margin: 0;
+    padding: 0px;
+    box-sizing: border-box;
+}
+html,body{line-height: 1.4;
+    font-weight:300 ;
+ font-family: "roboto,sans-serif" 
+}
+.nav_content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.logo_container{
+    width: 1100px;
+    margin: 0 auto;
+}
+nav{
+    box-shadow: 5px 5px 5px rgba(1,1,1,0.05);
+    position: sticky;
+    top: 0;
+    margin-bottom: 32px;
+    background-color: white;
+    padding:16px;
+}
+.bar_icons{
+    font-size: 34px;
+}
+
+.hero{
+    display: flex;
+   gap: 75px;
+   justify-content: center;
+   alignment-baseline: center;
+}
+.hero_content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.tag{color: aliceblue;
+    background-color: #149f39;
+    align-self: flex-start;
+    padding: 5px 10px;
+
+}
+.hero_content h1{
+    font-size: 72px;
+    line-height: 1.2;
+    font-weight: 400;
+}
+button{
+    padding: 10px 15px;
+    border: none;
+    transition: 0.2s ease-in-out;
+   }
+
+    .explore_btn{ background-color: #ffc066;
+
+    }
+    .features{
+        margin-top: 100px;
+        display: flex;
+        gap: 30px;
+        justify-content: center;
+        margin-bottom: 50px;
+    }
+    .feature{
+        display:flex;
+
+    }
+    .feature:hover{
+        transition: 0.2s ease-in-out;
+        box-shadow: 5px 5px 5px rgba(1,1,1,.05);
+    }
+    .divider{
+        border: 1px solid black;
+        margin: 20px 0px;
+    }
+    .menu{
+        display: flex;
+        flex-direction: column;
+    margin: 20px 0;
+        gap: 10px;
+        align-items: center;
+    }
+    .menu.tag{align-self: center;
+
+    }
+    .grid{
+        display: grid;
+        gap: 20PX;
+        grid-template-areas:
+        "I1 I1 I2 I7 "
+        "I1 I1 I2 I7 "
+        "I3 I5 I4 I7 "; 
+    }
+    .hover{
+     border-radius: 10px;
+     transition: 0.3s ease-in-out;
+    }
+    .hover:hover{
+        transform: scale(1.05);
+        
+    }
+    .item1{
+        grid-area: I1;
+    }
+    .item2{
+        grid-area: I2;
+    }
+    .item3{
+        grid-area: I3;
+    }
+    .item4{
+        grid-area: I4;
+    }
+    .item5{
+        grid-area: I5;
+    }
+    .item6{
+        grid-area: I7;
+    }
+    .footer_content{
+        background-color: #fff0db;
+        padding: 30px;
+        display: flex;
+        justify-content: space-between;
+    }
+.icons{
+    display: flex;
+}
